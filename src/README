@@ -1,0 +1,68 @@
+# Ejercicio 07: Question - Test de Java
+
+## 1. Descripción del Proyecto
+
+Este proyecto consiste en desarrollar un cuestionario interactivo por consola sobre el lenguaje de programación Java. El programa contiene un total de 50 preguntas tipo test, cada una con cuatro posibles respuestas (a, b, c y d). El usuario debe seleccionar la opción que considere correcta y el programa le indica inmediatamente si ha acertado o fallado.
+
+Además, cuenta con un sistema de validación estricta de entrada que comprueba que el usuario introduzca únicamente las opciones permitidas.
+
+## 2. Objetivos de Aprendizaje
+
+Los principales objetivos de este ejercicio son:
+
+- Practicar la interacción por línea de comandos mediante la clase `Scanner`.
+- Utilizar estructuras condicionales `if/else` para controlar el flujo del programa.
+- Trabajar con cadenas de texto (`String`).
+- Implementar arrays paralelos para almacenar preguntas, respuestas y soluciones.
+- Aplicar una correcta organización del código mediante diferentes clases y archivos Java.
+- Documentar el código utilizando JavaDoc.
+- Utilizar Git y GitHub para gestionar el trabajo en equipo y el control de versiones.
+
+## 3. Estructura del Proyecto y Arquitectura
+
+El proyecto se ha dividido en tres archivos Java para mantener el código organizado, facilitar su comprensión y separar las responsabilidades de cada parte.
+
+- **preguntas.java:** Contiene los 50 enunciados del cuestionario y proporciona el array correspondiente.
+- **respuestas.java:** Contiene los arrays con las cuatro opciones de respuesta (a, b, c y d), además de las soluciones correctas.
+- **Main.java:** Contiene el método principal del programa. Se encarga de mostrar las preguntas, leer las respuestas introducidas por teclado, comprobar si son correctas y gestionar las validaciones de entrada.
+
+Esta división permite trabajar de forma independiente en cada parte del proyecto y facilita el mantenimiento del código.
+
+## 4. Reglas de Ejecución y Flujo del Programa
+
+El funcionamiento del cuestionario sigue las siguientes reglas:
+
+1. El programa muestra las preguntas del test de forma secuencial.
+2. Cada pregunta presenta cuatro posibles respuestas: a, b, c y d.
+3. El usuario debe introducir únicamente una de esas cuatro letras.
+4. Después de cada respuesta, el programa indica inmediatamente si es correcta o incorrecta.
+5. Si el usuario introduce cualquier otro carácter o una respuesta no permitida, el programa muestra el mensaje **"Respuesta no válida"** y finaliza la ejecución inmediatamente.
+6. El cuestionario continúa hasta completar las 50 preguntas, siempre que las respuestas introducidas sean válidas.
+
+## 5. Instalación y Ejecución
+
+Para ejecutar el proyecto es necesario tener instalado el JDK de Java y disponer de una terminal o un entorno de desarrollo como IntelliJ IDEA o Eclipse.
+
+
+También es posible importar el proyecto en un IDE compatible con Java y ejecutar directamente la clase `Main`.
+
+## 6. Autores y Metodología de Trabajo
+
+Este proyecto ha sido desarrollado en pareja, utilizando Git y GitHub como herramientas de control de versiones y colaboración.
+
+**Autores:**
+- Lucia Gonzalez
+- Matheus
+
+**Organización del trabajo:**
+
+Para facilitar el desarrollo y permitir que ambos integrantes trabajasen simultáneamente, se crearon ramas independientes:
+
+- `feature/preguntas`: Rama destinada al desarrollo del archivo `preguntas.java`, incluyendo los 50 enunciados del cuestionario.
+- `feature/respuestas`: Rama destinada al desarrollo del archivo `respuestas.java`, incluyendo las opciones de respuesta y las soluciones correctas.
+
+Una vez finalizado el trabajo en cada rama, los cambios se integraron en la rama principal mediante merges.
+
+Esta metodología permitió repartir las tareas, trabajar en paralelo y reducir la posibilidad de conflictos de fusión (*merge conflicts*).
+
+Se ha utilizado Git para registrar los cambios realizados durante el desarrollo y GitHub como repositorio remoto para compartir y mantener el proyecto.
